@@ -1,1 +1,1 @@
-# 30-a-os-en-laplaza-de-toros-
+30-anos-en-la-plaza-de-toros
